@@ -1,2 +1,2 @@
 # GNN
-This is the code of GOODLab Assessment.
+This is the code for GOODLab Assessment. Please see the master branch for details.
